@@ -118,7 +118,8 @@ footer{padding:46px 0 24px;color:#fff;background:#10264a}
 .footer-main p{color:#b9c9e1;font-size:13px;line-height:1.7;max-width:360px;margin:9px 0}
 .footer-links{flex-wrap:wrap;color:#dce8f8}
 .copyright{border-top:1px solid rgba(255,255,255,.13);padding-top:20px;color:#91a8c9;font-size:12px;display:flex;justify-content:space-between;gap:20px}
-.whatsapp-float{position:fixed;z-index:30;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));width:58px;height:58px;border-radius:50%;background:#1fbf68;color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 10px 30px rgba(0,0,0,.2);transition:transform .2s}
+.whatsapp-float{position:fixed;z-index:30;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));width:58px;height:58px;border-radius:50%;background:#1fbf68;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.2);transition:transform .2s}
+.whatsapp-float svg{width:30px;height:30px;display:block}
 .whatsapp-float:hover{transform:translateY(-4px)}
 @media(animation-timeline:view()){
 .offer,.gallery figure,.contact-card,.faq details{animation:rise-in linear both;animation-timeline:view();animation-range:entry 0% entry 24%}
